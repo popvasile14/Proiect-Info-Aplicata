@@ -3,20 +3,273 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link rel="stylesheet" href="css/Learn.css" />
+    <title>Learn | Crumb</title>
+    <link rel="stylesheet" href="css/learn.css" />
   </head>
-  <body>
+
+  <body id="top">
     <header>
       <nav class="navbar">
-        <img src="img/crumb-logo.webp" alt="Crumb Logo" class="logo-image" />
-        <ul class="nav-menu-list">
-          <li><a href="index.html" class="nav-link active">Home</a></li>
-          <li><a href="Learn.html" class="nav-link">Learn</a></li>
-          <li><a href="SimLab.html" class="nav-link">SimLab</a></li>
-          <li><a href="Contact.html" class="nav-link">Contact</a></li>
+        <img src="img/crumb-logo.webp" alt="Crumb Logo" class="logo" />
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Learn.html" class="active">Learn</a></li>
+          <li><a href="SimLab.html">SimLab</a></li>
+          <li><a href="Contact.html">Contact</a></li>
         </ul>
       </nav>
     </header>
+
+    <div class="backbar">
+      <a href="#top">↑</a>
+      <span>CRUMB LEARNING CENTER</span>
+    </div>
+
+    <main>
+      <section class="hero">
+        <span class="label">LEARNING CENTER</span>
+        <h1>Learn. <span>Understand.</span> Create.</h1>
+        <p>
+          Discover electronic components, understand circuits and explore modern
+          technology.
+        </p>
+        <a href="#fundamentals" class="button">Start Learning</a>
+      </section>
+
+      <section class="intro">
+        <h2>Explore the World of Electronics</h2>
+        <p>Choose a chapter and start learning.</p>
+
+        <nav class="chapters">
+          <a href="#fundamentals">Fundamentals</a>
+          <a href="#technology">Components</a>
+          <a href="#circuits">Circuits</a>
+          <a href="#applications">Applications</a>
+          <a href="#tools">Tools</a>
+        </nav>
+      </section>
+
+      <section class="search-section">
+        <div class="heading">
+          <span class="label">EXPLORE</span>
+          <h2>Find Electronic Components</h2>
+          <p>Search for components, circuits and electronic tools.</p>
+        </div>
+
+        <div class="search-controls">
+          <div class="search-box">
+            <input
+              type="search"
+              id="componentSearch"
+              placeholder="Search components..."
+              autocomplete="off"
+            />
+
+            <div id="suggestions" class="suggestions" hidden></div>
+          </div>
+
+          <select id="componentFilter">
+            <option value="all">All Categories</option>
+            <option value="fundamentals">Fundamentals</option>
+            <option value="passive">Passive Components</option>
+            <option value="active">Active Components</option>
+            <option value="circuits">Circuits</option>
+            <option value="applications">Applications</option>
+            <option value="tools">Tools</option>
+          </select>
+        </div>
+
+        <p id="noResults" hidden>This word does not exist.</p>
+      </section>
+
+      <section id="fundamentals">
+        <div class="heading">
+          <span class="label">CHAPTER 01</span>
+          <h2>Electronics Fundamentals</h2>
+          <p>Every circuit is based on three important concepts.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card search-card" data-category="fundamentals">
+            <h3>Voltage</h3>
+            <p>Electrical potential difference between two points.</p>
+            <strong>Measured in Volts (V)</strong>
+          </article>
+
+          <article class="card search-card" data-category="fundamentals">
+            <h3>Current</h3>
+            <p>The flow of electric charge through a conductor.</p>
+            <strong>Measured in Amperes (A)</strong>
+          </article>
+
+          <article class="card search-card" data-category="fundamentals">
+            <h3>Resistance</h3>
+            <p>The opposition to the flow of electric current.</p>
+            <strong>Measured in Ohms (Ω)</strong>
+          </article>
+        </div>
+
+        <div class="note search-card" data-category="fundamentals">
+          <h3>Ohm's Law</h3>
+          <p>
+            Describes the relationship between voltage, current and resistance.
+          </p>
+          <div class="formula">V = I × R</div>
+        </div>
+      </section>
+
+      <section id="technology" class="alternate">
+        <div class="heading">
+          <span class="label">CHAPTER 02</span>
+          <h2>Electronic Components</h2>
+          <p>Components perform different functions inside a circuit.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card search-card" data-category="passive">
+            <h3>Resistors</h3>
+            <p>Limit current and divide voltage.</p>
+            <strong>Unit: Ohm (Ω)</strong>
+          </article>
+
+          <article class="card search-card" data-category="passive">
+            <h3>Capacitors</h3>
+            <p>Store electrical energy in an electric field.</p>
+            <strong>Unit: Farad (F)</strong>
+          </article>
+
+          <article class="card search-card" data-category="active">
+            <h3>Diodes</h3>
+            <p>Allow current to flow mainly in one direction.</p>
+            <strong>Two terminals</strong>
+          </article>
+
+          <article class="card search-card" data-category="active">
+            <h3>LEDs</h3>
+            <p>Produce light when current flows through them correctly.</p>
+            <strong>Light indication</strong>
+          </article>
+
+          <article class="card search-card" data-category="active">
+            <h3>Transistors</h3>
+            <p>Work as electronic switches or amplifiers.</p>
+            <strong>Switching and amplification</strong>
+          </article>
+
+          <article class="card search-card" data-category="active">
+            <h3>Integrated Circuits</h3>
+            <p>Combine multiple electronic components into one chip.</p>
+            <strong>Processing and control</strong>
+          </article>
+        </div>
+      </section>
+
+      <section id="circuits">
+        <div class="heading">
+          <span class="label">CHAPTER 03</span>
+          <h2>Understanding Circuits</h2>
+        </div>
+
+        <div class="grid">
+          <article class="card search-card" data-category="circuits">
+            <h3>Series Circuits</h3>
+            <p>Components are connected one after another.</p>
+
+            <ul>
+              <li>Same current through all components.</li>
+              <li>Voltage is divided.</li>
+              <li>Resistance is added.</li>
+            </ul>
+
+            <div class="formula">R = R₁ + R₂</div>
+          </article>
+
+          <article class="card search-card" data-category="circuits">
+            <h3>Parallel Circuits</h3>
+            <p>Components are connected across the same two points.</p>
+
+            <ul>
+              <li>Same voltage on each branch.</li>
+              <li>Current is divided.</li>
+              <li>Total resistance decreases.</li>
+            </ul>
+
+            <div class="formula">1/R = 1/R₁ + 1/R₂</div>
+          </article>
+        </div>
+      </section>
+
+      <section id="applications" class="alternate">
+        <div class="heading">
+          <span class="label">CHAPTER 04</span>
+          <h2>Real-World Applications</h2>
+        </div>
+
+        <div class="grid">
+          <article class="card search-card" data-category="applications">
+            <h3>Automotive</h3>
+            <p>
+              Electronic systems control engines, sensors and vehicle safety.
+            </p>
+          </article>
+
+          <article class="card search-card" data-category="applications">
+            <h3>Robotics</h3>
+            <p>Electronic circuits control motors and robotic systems.</p>
+          </article>
+
+          <article class="card search-card" data-category="applications">
+            <h3>Smart Technology</h3>
+            <p>
+              Electronic devices communicate and respond to their environment.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="tools">
+        <div class="heading">
+          <span class="label">CHAPTER 05</span>
+          <h2>Tools for Electronics</h2>
+        </div>
+
+        <div class="grid">
+          <article class="card search-card" data-category="tools">
+            <h3>Multimeter</h3>
+            <p>Measures voltage, current and resistance.</p>
+          </article>
+
+          <article class="card search-card" data-category="tools">
+            <h3>Oscilloscope</h3>
+            <p>Displays electrical signals as waveforms.</p>
+          </article>
+
+          <article class="card search-card" data-category="tools">
+            <h3>Breadboard</h3>
+            <p>Allows circuits to be assembled without soldering.</p>
+          </article>
+        </div>
+
+        <div class="note search-card" data-category="tools">
+          <h3>Safety First!</h3>
+          <p>
+            Start with low-voltage educational projects. Never experiment with
+            household electricity without proper training.
+          </p>
+        </div>
+      </section>
+
+      <section class="cta">
+        <h2>Ready to Experiment?</h2>
+        <p>Apply your knowledge in the Crumb simulator.</p>
+        <a href="SimLab.html" class="button">Explore SimLab →</a>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2027 | Pop Cosmin, Pop Vasile, Buibaș Alex</p>
+    </footer>
+
+    <script src="js/Learn.js"></script>
   </body>
 </html>

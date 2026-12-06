@@ -1,34 +1,116 @@
 <!doctype html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Crumb</title>
+    <title>Crumb - Home</title>
     <link rel="stylesheet" href="css/index.css" />
-</head>
+  </head>
   <body>
     <header>
       <nav class="navbar">
-        <img src="img/crumb-logo.webp" alt="Crumb Logo" class="logo-image">
-        <ul class="nav-menu-list">
-          <li><a href="index.html" class="nav-link active">Home</a></li>
-          <li><a href="Learn.html" class="nav-link">Learn</a></li>
-          <li><a href="SimLab.html" class="nav-link">SimLab</a></li>
-          <li><a href="Contact.html" class="nav-link">Contact</a></li>
+        <img src="img/crumb-logo.webp" alt="Crumb Logo" class="logo" />
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="Learn.html">Learn</a></li>
+          <li><a href="SimLab.html">SimLab</a></li>
+          <li><a href="Contact.html">Contact</a></li>
         </ul>
       </nav>
     </header>
+
     <main>
-        <section>
-            <h2>Real-time 3D Simulator</h2>
-            <p style="font-size: medium;">vom completa...</p>
-            <img src="img/poza1.jpg" alt="Crumb" style="border: 100px; width: 450px; height: 250px;">
-        </section>
+      <section class="hero">
+        <div>
+          <span class="label">WELCOME TO CRUMB</span>
+          <h1>Build. <span>Simulate.</span> Understand.</h1>
+          <p>
+            Explore electronics, discover components and understand how
+            electronic circuits work.
+          </p>
+          <a href="SimLab.html" class="button">Explore Simulator</a>
+          <a href="Learn.html" class="button secondary">Start Learning</a>
+        </div>
+
+        <img
+          src="img/chip.jfif"
+          alt="Electronic microchip used in digital circuits"
+        />
+      </section>
+
+      <section>
+        <div class="heading">
+          <span class="label">DISCOVER CRUMB</span>
+          <h2>What is <span>Crumb?</span></h2>
+          <p>A simple way to explore and understand electronics.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <h3>Explore Technology</h3>
+            <p>Discover electronic components and their functions.</p>
+            <a href="Learn.html#technology">Learn more →</a>
+          </article>
+
+          <article class="card">
+            <h3>Understand Circuits</h3>
+            <p>Learn how components interact inside electronic circuits.</p>
+            <a href="Learn.html#circuits">Learn more →</a>
+          </article>
+
+          <article class="card">
+            <h3>Discover Applications</h3>
+            <p>Explore how electronics is used in modern technology.</p>
+            <a href="Learn.html#applications">Learn more →</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="applications">
+        <div class="heading">
+          <span class="label">TECHNOLOGY AROUND US</span>
+          <h2>Electronics Powers <span>Our World</span></h2>
+        </div>
+
+        <div class="grid">
+          <article class="image-card">
+            <img
+              src="img/automotive.webp"
+              alt="Electronic systems inside a modern vehicle"
+            />
+            <h3>Automotive</h3>
+            <p>Technology used in modern vehicles.</p>
+          </article>
+
+          <article class="image-card">
+            <img
+              src="img/robotics.webp"
+              alt="Robotic equipment controlled by electronic systems"
+            />
+            <h3>Robotics</h3>
+            <p>Electronics that control intelligent machines.</p>
+          </article>
+
+          <article class="image-card">
+            <img
+              src="img/smart-tech.webp"
+              alt="Smart electronic devices used in everyday life"
+            />
+            <h3>Smart Technology</h3>
+            <p>Connected devices that simplify everyday life.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="cta">
+        <h2>Think it. <span>Build it.</span> Explore it.</h2>
+        <p>Start your electronics learning journey with Crumb.</p>
+        <a href="SimLab.html" class="button">Get Started</a>
+      </section>
     </main>
-    </br>
 
     <footer>
-        <p>&copy; 2027 |  grupa nebunaticilor</p>
+      <p>&copy; 2027 | Pop Cosmin, Pop Vasile, Buibaș Alex</p>
     </footer>
   </body>
 </html>

@@ -3,39 +3,87 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Crumb</title>
+    <link rel="stylesheet" href="css/contact.css" />
   </head>
-  <title>Crumb</title>
-  <link rel="stylesheet" href="css/contact.css" />
-
   <body>
     <header>
       <nav class="navbar">
-        <img src="img/crumb-logo.webp" alt="Crumb Logo" class="logo-image" />
-        <ul class="nav-menu-list">
-          <li><a href="index.html" class="nav-link active">Home</a></li>
-          <li><a href="Learn.html" class="nav-link">Learn</a></li>
-          <li><a href="SimLab.html" class="nav-link">SimLab</a></li>
-          <li><a href="Contact.html" class="nav-link">Contact</a></li>
+        <img src="img/crumb-logo.webp" alt="Crumb Logo" class="logo" />
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Learn.html">Learn</a></li>
+          <li><a href="SimLab.html">SimLab</a></li>
+          <li><a href="Contact.html" class="active">Contact</a></li>
         </ul>
       </nav>
     </header>
-    <br />
-    <main>
-      <h2>tombola 2027</h2>
-      <br />
 
-      <div>
-        <form action="#" method="post">
-          <label for="nume">Nume:</label>
-          <input type="text" id="nume" name="nume" required /><br />
-          <br />
-          <label for="email">Email:</label>
-          <input type="email" id="email" name="email" required /><br />
-          <br />
+    <main class="container">
+      <section class="intro">
+        <span class="label">CONTACT & SUPPORT</span>
+        <h1>Get in Touch</h1>
+        <p>Have a question or an idea to improve Crumb? Send us a message!</p>
+      </section>
 
-          <input type="submit" value="Trimite mesajul" />
+      <section class="contact-info">
+        <div class="card">
+          <h3>Email Us</h3>
+          <p>For questions and general information.</p>
+          <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>
+        </div>
+
+        <div class="card">
+          <h3>GitHub</h3>
+          <p>Explore our project and development.</p>
+          <a
+            href="https://github.com/popvasile14/Proiect---Crumb"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Visit our repository →
+          </a>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <h2>Send Us a Message</h2>
+
+        <form id="contactForm" novalidate>
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Enter your name" />
+          <small id="nameError"></small>
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="Enter your email" />
+          <small id="emailError"></small>
+
+          <label for="category">Message Category</label>
+          <select id="category">
+            <option value="">Select a category</option>
+            <option value="bug">Report a Bug</option>
+            <option value="suggestion">Suggestion</option>
+            <option value="feedback">Feedback</option>
+          </select>
+          <small id="categoryError"></small>
+
+          <label for="message">Your Message</label>
+          <textarea
+            id="message"
+            rows="5"
+            placeholder="Write your message..."
+          ></textarea>
+          <small id="messageError"></small>
+
+          <button type="submit">Send Message</button>
+          <p id="success"></p>
         </form>
-      </div>
+      </section>
     </main>
+
+    <footer>
+      <p>&copy; 2027 | Pop Cosmin, Pop Vasile, Buibaș Alex</p>
+    </footer>
+    <script src="js/Contact.js"></script>
   </body>
 </html>
